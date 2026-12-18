@@ -1,0 +1,30 @@
+WORK 10 AUTOMATED TEST REPORT
+Date: 2026-12-18 14:29:09
+Executable: C:\Projects\Cpp-Practical-Works-1-10\cmake-build-debug\Work10_1.exe
+
+PASS | Empty file | exit=0 | left_sum=0; right_sum=0
+PASS | Single value 5 | exit=0 | left_sum=0; right_sum=0
+PASS | 5|3|7 | exit=0 | left_sum=3; right_sum=7
+PASS | Duplicates 5|5|5 | exit=0 | left_sum=0; right_sum=10
+PASS | Negative and positive values | exit=0 | left_sum=-4; right_sum=3
+PASS | Ascending 1|2|3|4|5 | exit=0 | left_sum=0; right_sum=14
+PASS | Descending 5|4|3|2|1 | exit=0 | left_sum=10; right_sum=0
+PASS | PDF main example | exit=0 | left_sum=21; right_sum=37
+PASS | PDF duplicate root example | exit=0 | left_sum=21; right_sum=45
+PASS | INT_MIN | exit=0 | left_sum=0; right_sum=0
+PASS | INT_MAX | exit=0 | left_sum=0; right_sum=0
+PASS | Leading empty token | rejected as expected | exit=1 | Element 1: empty token
+PASS | Trailing empty token | rejected as expected | exit=1 | Element 2: empty token
+PASS | Internal empty token | rejected as expected | exit=1 | Element 2: empty token
+PASS | Sign without digits | rejected as expected | exit=1 | Element 2: sign without digits
+PASS | Invalid character | rejected as expected | exit=1 | Element 2: invalid character
+PASS | Leading whitespace | rejected as expected | exit=1 | Element 2: invalid character
+PASS | Trailing whitespace | rejected as expected | exit=1 | Element 2: invalid character
+PASS | Whitespace inside number | rejected as expected | exit=1 | Element 2: invalid character
+PASS | Decimal number | rejected as expected | exit=1 | Element 2: invalid character
+PASS | Repeated sign | rejected as expected | exit=1 | Element 2: invalid character
+PASS | Integer overflow above INT_MAX | rejected as expected | exit=1 | Element 1: integer out of range
+PASS | Integer overflow below INT_MIN | rejected as expected | exit=1 | Element 1: integer out of range
+PASS | Missing input file | rejected as expected | exit=1 | Cannot open input file: input.bin
+
+SUMMARY: 24 PASS, 0 FAIL, 24 TOTAL
